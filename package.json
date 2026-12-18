@@ -1,0 +1,13 @@
+{
+  "name": "ahsanul-furqon-portfolio",
+  "private": true,
+  "description": "Static personal portfolio of Ahsanul Furqon",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch",
+    "serve": "npx --yes serve -l 5500 ."
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

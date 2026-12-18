@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahsanul Furqon: Software Engineer (Full-stack Web)</title>
+  <meta name="description" content="Computer Engineering student at Universitas Brawijaya building full-stack web apps and back-end systems. Open to paid internships (remote).">
+  <meta name="author" content="Ahsanul Furqon">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <!-- Open Graph / link previews. TODO: update the domain if it is not furqon.me -->
+  <link rel="canonical" href="https://furqon.me/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://furqon.me/">
+  <meta property="og:title" content="Ahsanul Furqon: Software Engineer (Full-stack Web)">
+  <meta property="og:description" content="Full-stack web apps and back-end systems. Open to paid internships (remote).">
+  <meta property="og:image" content="https://furqon.me/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Marks JS as available (enables reveal animation) and restores the saved language before paint. -->
+  <script>
+    document.documentElement.classList.add('js');
+    try { var l = localStorage.getItem('lang'); if (l === 'id' || l === 'en') document.documentElement.lang = l; } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- Icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></g></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></g></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></g></symbol>
+  </svg>
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-amber-500 focus:px-4 focus:py-2 focus:text-black">
+    <span data-lang="en">Skip to content</span><span data-lang="id">Langsung ke konten</span>
+  </a>
+
+  <!-- ============================== NAVBAR ============================== -->
+  <header class="glass-nav fixed inset-x-0 top-0 z-50">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4" aria-label="Main">
+      <a href="#top" class="font-heading text-xl font-bold tracking-tight text-white transition-colors hover:text-amber-400">
+        Ahsanul <span class="text-amber-500">Furqon</span>
+      </a>
+
+      <div class="hidden items-center gap-7 lg:flex">
+        <a href="#about" class="nav-link"><span data-lang="en">About</span><span data-lang="id">Tentang</span></a>
+        <a href="#experience" class="nav-link"><span data-lang="en">Experience</span><span data-lang="id">Pengalaman</span></a>
+        <a href="#projects" class="nav-link"><span data-lang="en">Projects</span><span data-lang="id">Proyek</span></a>
+        <a href="#skills" class="nav-link"><span data-lang="en">Skills</span><span data-lang="id">Keahlian</span></a>
+        <a href="#certificates" class="nav-link"><span data-lang="en">Certificates</span><span data-lang="id">Sertifikat</span></a>
+        <a href="#contact" class="nav-link"><span data-lang="en">Contact</span><span data-lang="id">Kontak</span></a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center rounded-full border border-line p-0.5" role="group" aria-label="Language / Bahasa">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="id" aria-pressed="false">ID</button>
+        </div>
+        <a href="assets/cv/CV-Ahsanul-Furqon.pdf" class="btn-primary hidden !px-4 !py-2 !text-xs sm:inline-flex" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+          <span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span>
+        </a>
+        <button id="menu-btn" type="button" class="rounded-lg p-2 text-2xl text-slate-300 hover:text-amber-400 lg:hidden"
+                aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"
+                data-en-label="Open menu" data-id-label="Buka menu">
+          <svg class="icon" data-icon="open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon hidden" data-icon="close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="hidden border-t border-line bg-card lg:hidden">
+      <div class="flex flex-col px-6 py-3 text-center">
+        <a href="#about" class="nav-link border-b border-white/5 py-3"><span data-lang="en">About</span><span data-lang="id">Tentang</span></a>
+        <a href="#experience" class="nav-link border-b border-white/5 py-3"><span data-lang="en">Experience</span><span data-lang="id">Pengalaman</span></a>
+        <a href="#projects" class="nav-link border-b border-white/5 py-3"><span data-lang="en">Projects</span><span data-lang="id">Proyek</span></a>
+        <a href="#skills" class="nav-link border-b border-white/5 py-3"><span data-lang="en">Skills</span><span data-lang="id">Keahlian</span></a>
+        <a href="#certificates" class="nav-link border-b border-white/5 py-3"><span data-lang="en">Certificates</span><span data-lang="id">Sertifikat</span></a>
+        <a href="#contact" class="nav-link border-b border-white/5 py-3"><span data-lang="en">Contact</span><span data-lang="id">Kontak</span></a>
+        <a href="assets/cv/CV-Ahsanul-Furqon.pdf" class="py-3 text-sm font-bold text-amber-500" download>
+          <span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section id="top" class="relative overflow-hidden pt-28 pb-20 md:flex md:min-h-screen md:items-center md:pt-24">
+      <div class="pointer-events-none absolute -right-20 top-24 -z-10 h-96 w-96 rounded-full bg-amber-500/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute bottom-10 -left-20 -z-10 h-72 w-72 rounded-full bg-blue-500/10 blur-3xl"></div>
+
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-[1.5fr_1fr]">
+        <div class="order-2 md:order-1">
+          <p class="inline-flex items-center gap-2 rounded-full border border-green-500/20 bg-green-500/10 px-3 py-1 text-xs font-semibold text-green-400">
+            <span class="h-2 w-2 animate-pulse rounded-full bg-green-400" aria-hidden="true"></span>
+            <span data-lang="en">Open to paid internship · Remote · Available now</span>
+            <span data-lang="id">Terbuka untuk paid internship · Remote · Siap mulai</span>
+          </p>
+
+          <h1 class="mt-6 font-heading text-5xl font-extrabold leading-tight text-white md:text-7xl">Ahsanul Furqon</h1>
+          <p class="mt-3 font-heading text-xl font-semibold md:text-2xl">
+            <span class="bg-gradient-to-r from-amber-400 via-orange-500 to-amber-600 bg-clip-text text-transparent">Software Engineer · Full-stack Web</span>
+          </p>
+
+          <p class="mt-6 max-w-xl border-l-4 border-amber-500/50 pl-4 text-lg leading-relaxed text-slate-400">
+            <span data-lang="en">I build full-stack web apps and back-end systems that hold up under real load: from an internal performance-monitoring system at a government agency to banking microservices load-tested at over 3,000 requests per second.</span>
+            <span data-lang="id">Saya membangun aplikasi web full-stack dan sistem back-end yang tetap andal di bawah beban nyata: dari sistem monitoring kinerja internal di instansi pemerintah hingga microservices perbankan yang diuji lebih dari 3.000 request per detik.</span>
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="assets/cv/CV-Ahsanul-Furqon.pdf" class="btn-primary" download>
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+              <span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span>
+            </a>
+            <a href="#contact" class="btn-ghost">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span data-lang="en">Contact me</span><span data-lang="id">Hubungi saya</span>
+            </a>
+            <a href="https://github.com/Flax9" target="_blank" rel="noopener" class="rounded-full border border-line p-3 text-slate-400 transition hover:border-amber-500/60 hover:text-white" aria-label="GitHub">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/ahsanul-furqon" target="_blank" rel="noopener" class="rounded-full border border-line p-3 text-slate-400 transition hover:border-[#0a66c2] hover:text-white" aria-label="LinkedIn">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="order-1 flex justify-center md:order-2">
+          <div class="group relative">
+            <div class="absolute -inset-2 rounded-full bg-gradient-to-tr from-amber-500 to-amber-700 opacity-20 blur-2xl transition duration-700 group-hover:opacity-40" aria-hidden="true"></div>
+            <picture>
+              <source srcset="assets/img/profile.webp" type="image/webp">
+              <img src="assets/img/profile.jpg" width="640" height="640"
+                   alt="Portrait of Ahsanul Furqon" data-en-alt="Portrait of Ahsanul Furqon" data-id-alt="Foto Ahsanul Furqon"
+                   class="relative h-44 w-44 rounded-full border-2 border-amber-500/30 bg-card object-cover p-1.5 shadow-2xl md:h-80 md:w-80">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section id="about" class="py-20">
+      <div class="mx-auto grid max-w-6xl gap-10 px-6 md:grid-cols-[1.5fr_1fr]">
+        <div class="reveal">
+          <p class="eyebrow"><span data-lang="en">About</span><span data-lang="id">Tentang</span></p>
+          <h2 class="section-title"><span data-lang="en">About me</span><span data-lang="id">Tentang saya</span></h2>
+          <div class="mt-6 space-y-4 leading-relaxed text-slate-400">
+            <p data-lang="en">I'm a 7th-semester Computer Engineering student at Universitas Brawijaya, currently working on my thesis. Over the past year I've shipped web systems across very different settings: an internship at the IT unit of BBPOM Surabaya, a capstone with CIMB Niaga, and Pertamina Camp 2026, where my team was a <span class="text-slate-200">top-10 finalist</span>.</p>
+            <p data-lang="id">Saya mahasiswa Teknik Komputer Universitas Brawijaya semester 7 yang sedang menyelesaikan skripsi. Setahun terakhir saya membangun sistem web di lingkungan yang sangat berbeda: PKL di Fungsi IT BBPOM Surabaya, capstone bersama CIMB Niaga, dan Pertamina Camp 2026, tempat tim saya masuk <span class="text-slate-200">10 finalis terbaik</span>.</p>
+            <p data-lang="en">I'm most at home on the back end (APIs, databases, and making systems reliable), but I build the front end too when the product needs it. I'm looking for a paid internship where I can contribute to real products and learn from an experienced engineering team.</p>
+            <p data-lang="id">Saya paling kuat di sisi back-end (API, database, dan membuat sistem tetap andal), tetapi juga mengerjakan front-end saat produk membutuhkannya. Saya mencari paid internship untuk berkontribusi pada produk nyata dan belajar dari tim engineering yang berpengalaman.</p>
+          </div>
+        </div>
+
+        <dl class="reveal card grid content-start gap-5 p-6">
+          <div class="flex gap-3">
+            <svg class="icon mt-0.5 text-amber-500" aria-hidden="true"><use href="#i-cap"/></svg>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-500"><span data-lang="en">Education</span><span data-lang="id">Pendidikan</span></dt>
+              <dd class="text-slate-200">Universitas Brawijaya</dd>
+              <dd class="text-sm text-slate-400"><span data-lang="en">Computer Engineering · 7th semester</span><span data-lang="id">Teknik Komputer · Semester 7</span></dd>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <span class="mt-0.5 w-[1.1em] text-center font-heading text-sm font-bold text-amber-500" aria-hidden="true">✦</span>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-500"><span data-lang="en">GPA</span><span data-lang="id">IPK</span></dt>
+              <dd class="text-slate-200">3.61 <span class="text-slate-500">/ 4.00</span></dd>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <svg class="icon mt-0.5 text-amber-500" aria-hidden="true"><use href="#i-pin"/></svg>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-500"><span data-lang="en">Location</span><span data-lang="id">Lokasi</span></dt>
+              <dd class="text-slate-200">Indonesia · Remote</dd>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <svg class="icon mt-0.5 text-amber-500" aria-hidden="true"><use href="#i-trophy"/></svg>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-500"><span data-lang="en">Highlight</span><span data-lang="id">Sorotan</span></dt>
+              <dd class="text-slate-200"><span data-lang="en">Top 10 Finalist, Pertamina Camp 2026</span><span data-lang="id">Finalis 10 Tim Terbaik, Pertamina Camp 2026</span></dd>
+            </div>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================== EXPERIENCE ============================== -->
+    <section id="experience" class="bg-[#0f0f0f] py-20">
+      <div class="mx-auto max-w-4xl px-6">
+        <div class="reveal">
+          <p class="eyebrow"><span data-lang="en">Experience</span><span data-lang="id">Pengalaman</span></p>
+          <h2 class="section-title"><span data-lang="en">What I've been working on</span><span data-lang="id">Yang saya kerjakan</span></h2>
+        </div>
+
+        <ol class="relative mt-10 border-l border-line pl-8">
+          <!-- Pertamina Camp -->
+          <li class="reveal relative mb-10">
+            <span class="absolute -left-[41px] top-1.5 h-4 w-4 rounded-full border-2 border-amber-500 bg-ink" aria-hidden="true"></span>
+            <p class="text-xs font-semibold uppercase tracking-wider text-amber-500"><span data-lang="en">Sep – Dec 2026</span><span data-lang="id">Sep – Des 2026</span></p>
+            <h3 class="mt-1 font-heading text-xl font-bold text-white">
+              <span data-lang="en">Full-stack Developer (Internship program)</span><span data-lang="id">Full-stack Developer (Program magang)</span>
+            </h3>
+            <p class="text-sm text-slate-400">
+              <span data-lang="en">Pertamina Camp 2026 · Faculty of Computer Science, Universitas Brawijaya × Pertamina</span>
+              <span data-lang="id">Pertamina Camp 2026 · FILKOM Universitas Brawijaya × Pertamina</span>
+            </p>
+            <p class="label mt-3 border border-amber-500/30 bg-amber-500/10 text-amber-400">
+              <svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>
+              <span data-lang="en">Top 10 Finalist</span><span data-lang="id">Finalis 10 Tim Terbaik</span>
+            </p>
+            <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-400 marker:text-amber-500">
+              <li><span data-lang="en">Built the web portal, both front end and back end, for a procurement document automation platform.</span><span data-lang="id">Membangun portal web, front-end dan back-end, untuk platform otomatisasi dokumen pengadaan.</span></li>
+              <li><span data-lang="en">Integrated the portal with a separate AI document-generation service developed by teammates.</span><span data-lang="id">Mengintegrasikan portal dengan layanan AI pembuat dokumen yang dikembangkan rekan tim.</span></li>
+              <li><span data-lang="en">Selected as one of the top 10 teams.</span><span data-lang="id">Terpilih sebagai salah satu dari 10 tim terbaik.</span></li>
+            </ul>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="tag">Laravel</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
+          </li>
+
+          <!-- Capstone -->
+          <li class="reveal relative mb-10">
+            <span class="absolute -left-[41px] top-1.5 h-4 w-4 rounded-full border-2 border-blue-500 bg-ink" aria-hidden="true"></span>
+            <p class="text-xs font-semibold uppercase tracking-wider text-blue-400"><span data-lang="en">Feb – May 2026</span><span data-lang="id">Feb – Mei 2026</span></p>
+            <h3 class="mt-1 font-heading text-xl font-bold text-white">Back-end Developer &amp; Load Tester</h3>
+            <p class="text-sm text-slate-400">
+              <span data-lang="en">Capstone Project with CIMB Niaga · Universitas Brawijaya</span>
+              <span data-lang="id">Capstone Project bersama CIMB Niaga · Universitas Brawijaya</span>
+            </p>
+            <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-400 marker:text-blue-400">
+              <li><span data-lang="en">Built the entire back end of a banking microservices system in Go and gRPC, designed for sudden transaction spikes.</span><span data-lang="id">Membangun seluruh back-end sistem microservices perbankan dengan Go dan gRPC, dirancang untuk lonjakan transaksi mendadak.</span></li>
+              <li><span data-lang="en">Designed and ran k6 load tests: 1,009,693 iterations in 5 minutes with a 100% success rate (~3,359 RPS, 1,500 virtual users, local machine).</span><span data-lang="id">Merancang dan menjalankan uji beban k6: 1.009.693 iterasi dalam 5 menit dengan tingkat sukses 100% (~3.359 RPS, 1.500 virtual users, mesin lokal).</span></li>
+              <li><span data-lang="en">Added reliability safeguards: Redis rate limiting, circuit breaker, and distributed tracing.</span><span data-lang="id">Menambahkan pengaman keandalan: rate limiting Redis, circuit breaker, dan distributed tracing.</span></li>
+            </ul>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="tag">Go</span><span class="tag">gRPC</span><span class="tag">Kafka</span><span class="tag">Redis</span><span class="tag">HAProxy</span><span class="tag">Docker</span><span class="tag">k6</span><span class="tag">Grafana</span></div>
+          </li>
+
+          <!-- BBPOM -->
+          <li class="reveal relative mb-10">
+            <span class="absolute -left-[41px] top-1.5 h-4 w-4 rounded-full border-2 border-purple-500 bg-ink" aria-hidden="true"></span>
+            <p class="text-xs font-semibold uppercase tracking-wider text-purple-400">Jan – Mar 2026</p>
+            <h3 class="mt-1 font-heading text-xl font-bold text-white">
+              <span data-lang="en">Software Developer Intern, IT Unit</span><span data-lang="id">Praktik Kerja Lapangan, Fungsi IT</span>
+            </h3>
+            <p class="text-sm text-slate-400">
+              <span data-lang="en">Balai Besar POM Surabaya (Indonesian FDA, Surabaya office)</span>
+              <span data-lang="id">Balai Besar POM Surabaya</span>
+            </p>
+            <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-400 marker:text-purple-400">
+              <li><span data-lang="en">Built a web-based performance-monitoring system that replaces manual reporting of performance indicators and budget realisation.</span><span data-lang="id">Membangun sistem web monitoring kinerja yang menggantikan pelaporan manual indikator kinerja dan realisasi anggaran.</span></li>
+              <li><span data-lang="en">Implemented smart data entry, bulk Excel/CSV import with validation, a multi-level approval workflow, and Excel/PDF reports.</span><span data-lang="id">Mengimplementasikan entri data pintar, import massal Excel/CSV dengan validasi, alur persetujuan bertingkat, serta laporan Excel/PDF.</span></li>
+              <li><span data-lang="en">Secured the app with role-based access control and email OTP; delivered as a working prototype tested by my supervisor's division.</span><span data-lang="id">Mengamankan aplikasi dengan hak akses berbasis peran dan OTP email; diserahkan sebagai prototipe fungsional yang diuji divisi pembimbing.</span></li>
+            </ul>
+            <div class="mt-3 flex flex-wrap gap-2"><span class="tag">CodeIgniter 4</span><span class="tag">MySQL</span><span class="tag">JavaScript (AJAX)</span></div>
+          </li>
+
+          <!-- UB -->
+          <li class="reveal relative">
+            <span class="absolute -left-[41px] top-1.5 h-4 w-4 rounded-full border-2 border-slate-500 bg-ink" aria-hidden="true"></span>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400"><span data-lang="en">2023 – Present</span><span data-lang="id">2023 – Sekarang</span></p>
+            <h3 class="mt-1 font-heading text-xl font-bold text-white">
+              <span data-lang="en">B.Eng. Computer Engineering</span><span data-lang="id">S1 Teknik Komputer</span>
+            </h3>
+            <p class="text-sm text-slate-400">
+              Universitas Brawijaya · <span data-lang="en">7th semester, thesis · GPA 3.61</span><span data-lang="id">Semester 7, skripsi · IPK 3.61</span>
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <section id="projects" class="py-20">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="reveal">
+          <p class="eyebrow"><span data-lang="en">Projects</span><span data-lang="id">Proyek</span></p>
+          <h2 class="section-title"><span data-lang="en">Featured projects</span><span data-lang="id">Proyek unggulan</span></h2>
+          <p class="mt-3 text-slate-400"><span data-lang="en">Problems I've solved, and how.</span><span data-lang="id">Masalah yang saya selesaikan, dan caranya.</span></p>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+
+          <!-- 1. Capstone -->
+          <article class="reveal card flex flex-col p-7 transition hover:border-amber-500/40 hover:shadow-glow">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="label border border-blue-500/30 bg-blue-500/10 text-blue-300"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span data-lang="en">Team project</span><span data-lang="id">Proyek tim</span></span>
+              <span class="label border border-line text-slate-400">Capstone × CIMB Niaga</span>
+            </div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-white">High-Load Banking Microservices</h3>
+            <dl class="detail mt-4 flex-1">
+              <dt><span data-lang="en">Problem</span><span data-lang="id">Masalah</span></dt>
+              <dd><span data-lang="en">Banking transactions can spike suddenly (around 30,000 transactions), and a monolith with synchronous writes becomes the bottleneck.</span><span data-lang="id">Transaksi perbankan bisa melonjak mendadak (sekitar 30.000 transaksi), dan monolit dengan penulisan sinkron menjadi bottleneck.</span></dd>
+              <dt><span data-lang="en">Role</span><span data-lang="id">Peran</span></dt>
+              <dd><span data-lang="en">Entire back end + load testing.</span><span data-lang="id">Seluruh back-end + uji beban.</span></dd>
+              <dt><span data-lang="en">Solution</span><span data-lang="id">Solusi</span></dt>
+              <dd><span data-lang="en">Go microservices over gRPC behind HAProxy; Kafka for asynchronous transaction processing; Redis rate limiting; circuit breaker; per-request tracing; fully containerised with Docker; Grafana dashboards.</span><span data-lang="id">Microservices Go dengan gRPC di belakang HAProxy; Kafka untuk pemrosesan transaksi asinkron; rate limiting Redis; circuit breaker; tracing per request; seluruhnya di Docker; dashboard Grafana.</span></dd>
+              <dt><span data-lang="en">Result</span><span data-lang="id">Hasil</span></dt>
+              <dd>
+                <span class="mt-1 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                  <span class="rounded-lg border border-line bg-ink p-2 text-center"><span class="block font-heading text-lg font-bold text-amber-400">100%</span><span class="text-[11px] text-slate-500"><span data-lang="en">success</span><span data-lang="id">sukses</span></span></span>
+                  <span class="rounded-lg border border-line bg-ink p-2 text-center"><span class="block font-heading text-lg font-bold text-amber-400"><span data-lang="en">~3,359</span><span data-lang="id">~3.359</span></span><span class="text-[11px] text-slate-500">RPS</span></span>
+                  <span class="rounded-lg border border-line bg-ink p-2 text-center"><span class="block font-heading text-lg font-bold text-amber-400"><span data-lang="en">1,500</span><span data-lang="id">1.500</span></span><span class="text-[11px] text-slate-500">virtual users</span></span>
+                  <span class="rounded-lg border border-line bg-ink p-2 text-center"><span class="block font-heading text-lg font-bold text-amber-400">974 ms</span><span class="text-[11px] text-slate-500">p95</span></span>
+                </span>
+                <span class="mt-2 block text-xs text-slate-500"><span data-lang="en">1,009,693 iterations in 5 minutes, measured on a laptop (throughput was hardware-bound).</span><span data-lang="id">1.009.693 iterasi dalam 5 menit, diukur di laptop (throughput dibatasi perangkat keras).</span></span>
+              </dd>
+            </dl>
+            <div class="mt-2 flex flex-wrap gap-2"><span class="tag">Go</span><span class="tag">gRPC</span><span class="tag">Kafka</span><span class="tag">Redis</span><span class="tag">Docker</span><span class="tag">k6</span></div>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-line pt-5">
+              <a class="btn-small" href="https://github.com/Flax9/Capstone-B-4-2026" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
+            </div>
+          </article>
+
+          <!-- 2. Pertamina -->
+          <article class="reveal card flex flex-col p-7 transition hover:border-amber-500/40 hover:shadow-glow">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="label border border-amber-500/30 bg-amber-500/10 text-amber-400"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg><span data-lang="en">Top 10 Finalist</span><span data-lang="id">Finalis 10 Besar</span></span>
+              <span class="label border border-blue-500/30 bg-blue-500/10 text-blue-300"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span data-lang="en">Team project</span><span data-lang="id">Proyek tim</span></span>
+              <span class="label border border-line text-slate-400">Pertamina Camp 2026</span>
+            </div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-white">Procurement Document Automation</h3>
+            <dl class="detail mt-4 flex-1">
+              <dt><span data-lang="en">Problem</span><span data-lang="id">Masalah</span></dt>
+              <dd><span data-lang="en">Preparing procurement and tender documents by hand is slow and error-prone.</span><span data-lang="id">Penyusunan dokumen pengadaan dan tender secara manual lambat dan rawan kesalahan.</span></dd>
+              <dt><span data-lang="en">Role</span><span data-lang="id">Peran</span></dt>
+              <dd><span data-lang="en">Full-stack web portal, front end and back end (the AI generator was built by teammates).</span><span data-lang="id">Portal web full-stack, front-end dan back-end (generator AI dikerjakan rekan tim).</span></dd>
+              <dt><span data-lang="en">Solution</span><span data-lang="id">Solusi</span></dt>
+              <dd><span data-lang="en">A Laravel web portal connected to a FastAPI microservice that drafts documents with a locally hosted language model.</span><span data-lang="id">Portal web Laravel yang terhubung ke microservice FastAPI untuk menyusun dokumen dengan model bahasa yang berjalan lokal.</span></dd>
+              <dt><span data-lang="en">Result</span><span data-lang="id">Hasil</span></dt>
+              <dd><span data-lang="en">Top 10 finalist, Pertamina Camp 2026.</span><span data-lang="id">Finalis 10 Tim Terbaik Pertamina Camp 2026.</span></dd>
+            </dl>
+            <div class="mt-2 flex flex-wrap gap-2"><span class="tag">Laravel</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-line pt-5">
+              <a class="btn-small" href="https://github.com/Flax9/Pertamina" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
+              <a class="btn-small" href="assets/certs/pertamina-camp-2026.jpg" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span data-lang="en">Certificate</span><span data-lang="id">Sertifikat</span></a>
+            </div>
+          </article>
+
+          <!-- 3. E-Kinerja BBPOM -->
+          <article class="reveal card flex flex-col p-7 transition hover:border-amber-500/40 hover:shadow-glow">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="label border border-purple-500/30 bg-purple-500/10 text-purple-300"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span data-lang="en">Internal project</span><span data-lang="id">Proyek internal</span></span>
+              <span class="label border border-line text-slate-400"><span data-lang="en">Internship · BBPOM Surabaya</span><span data-lang="id">PKL · BBPOM Surabaya</span></span>
+            </div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-white">E-Kinerja: Performance Monitoring System</h3>
+            <dl class="detail mt-4 flex-1">
+              <dt><span data-lang="en">Problem</span><span data-lang="id">Masalah</span></dt>
+              <dd><span data-lang="en">Performance indicators, budget realisation, and revision requests were tracked manually across divisions.</span><span data-lang="id">Indikator kinerja, realisasi anggaran, dan pengajuan revisi dipantau secara manual antar divisi.</span></dd>
+              <dt><span data-lang="en">Role</span><span data-lang="id">Peran</span></dt>
+              <dd><span data-lang="en">Developer (internship).</span><span data-lang="id">Developer (PKL).</span></dd>
+              <dt><span data-lang="en">Solution</span><span data-lang="id">Solusi</span></dt>
+              <dd><span data-lang="en">CodeIgniter 4 app with an interactive dashboard, AJAX auto-fill data entry, bulk Excel/CSV import through a validation staging area, a multi-level approval workflow with document upload, email OTP, and in-app and Telegram notifications.</span><span data-lang="id">Aplikasi CodeIgniter 4 dengan dashboard interaktif, entri data auto-fill (AJAX), import massal Excel/CSV lewat staging validasi, alur persetujuan bertingkat dengan unggah dokumen, OTP email, serta notifikasi in-app dan Telegram.</span></dd>
+              <dt><span data-lang="en">Result</span><span data-lang="id">Hasil</span></dt>
+              <dd><span data-lang="en">Working prototype; all features passed testing by the supervising division.</span><span data-lang="id">Prototipe fungsional; seluruh fitur lolos uji divisi pembimbing.</span></dd>
+            </dl>
+            <div class="mt-2 flex flex-wrap gap-2"><span class="tag">CodeIgniter 4</span><span class="tag">MySQL</span><span class="tag">AJAX</span><span class="tag">Telegram Bot</span></div>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-line pt-5">
+              <a class="btn-small" href="https://github.com/Flax9/Project-PKL-Flax" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
+              <!-- TODO: add anonymised screenshots link when available -->
+            </div>
+          </article>
+
+          <!-- 4. E-Ticket -->
+          <article class="reveal card flex flex-col p-7 transition hover:border-amber-500/40 hover:shadow-glow">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="label border border-green-500/30 bg-green-500/10 text-green-300"><span data-lang="en">Solo project</span><span data-lang="id">Proyek mandiri</span></span>
+              <span class="label border border-line text-slate-400"><span data-lang="en">BNSP Web Developer portfolio</span><span data-lang="id">Portofolio BNSP Web Developer</span></span>
+            </div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-white">E-Ticket: Internal Helpdesk</h3>
+            <dl class="detail mt-4 flex-1">
+              <dt><span data-lang="en">Problem</span><span data-lang="id">Masalah</span></dt>
+              <dd><span data-lang="en">Internal service requests need clear ownership, deadlines, and an audit trail.</span><span data-lang="id">Permintaan layanan internal butuh penanggung jawab, tenggat, dan jejak audit yang jelas.</span></dd>
+              <dt><span data-lang="en">Role</span><span data-lang="id">Peran</span></dt>
+              <dd><span data-lang="en">Solo project, end to end.</span><span data-lang="id">Proyek mandiri, dari awal sampai akhir.</span></dd>
+              <dt><span data-lang="en">Solution</span><span data-lang="id">Solusi</span></dt>
+              <dd><span data-lang="en">CodeIgniter 4 + MariaDB helpdesk with login + OTP, three user roles, automatic SLA tracking, alerts and resource monitoring, Excel/PDF export, and Chart.js dashboards. Least-privilege database account, backup and restore scripts.</span><span data-lang="id">Helpdesk CodeIgniter 4 + MariaDB dengan login + OTP, tiga peran pengguna, SLA otomatis, alert dan monitor resource, ekspor Excel/PDF, dan dashboard Chart.js. Akun database berhak minimum, skrip backup dan restore.</span></dd>
+              <dt><span data-lang="en">Result</span><span data-lang="id">Hasil</span></dt>
+              <dd><span data-lang="en">119 cross-role HTTP checks, a 50-concurrent-session stress test, PHPUnit tests, PHPStan level 5, PSR-12, tagged releases.</span><span data-lang="id">119 pemeriksaan HTTP lintas peran, uji 50 sesi serentak, uji PHPUnit, PHPStan level 5, PSR-12, rilis bertag.</span></dd>
+            </dl>
+            <div class="mt-2 flex flex-wrap gap-2"><span class="tag">CodeIgniter 4</span><span class="tag">MariaDB</span><span class="tag">Bootstrap 5</span><span class="tag">Chart.js</span><span class="tag">PHPUnit</span></div>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-line pt-5">
+              <a class="btn-small" href="https://github.com/Flax3-ops/E-Ticket" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- More projects -->
+        <h3 class="reveal mt-16 font-heading text-2xl font-bold text-white"><span data-lang="en">More projects</span><span data-lang="id">Proyek lainnya</span></h3>
+        <div class="mt-6 grid gap-5 md:grid-cols-3">
+          <article class="reveal card flex flex-col p-6 transition hover:border-amber-500/40">
+            <h4 class="font-heading text-lg font-bold text-white">FilkomHub</h4>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-400">
+              <span data-lang="en">Smart-campus platform for FILKOM UB: one SSO login and notification hub for three subsystems. I built the <span class="text-slate-200">Smart Facility</span> module (room search &amp; booking).</span>
+              <span data-lang="id">Platform smart campus FILKOM UB: satu login SSO dan pusat notifikasi untuk tiga subsistem. Saya membangun modul <span class="text-slate-200">Smart Facility</span> (cari &amp; booking ruang).</span>
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2"><span class="tag">Laravel 12</span><span class="tag">Livewire</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span></div>
+            <a class="btn-small mt-4 self-start" href="https://github.com/Flax9/FilkomHub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
+          </article>
+          <article class="reveal card flex flex-col p-6 transition hover:border-amber-500/40">
+            <h4 class="font-heading text-lg font-bold text-white">ETL Climate Insight</h4>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-400">
+              <span data-lang="en">End-to-end data pipeline for Jakarta climate and rainfall analytics: ETL processing, data cleaning, automated aggregation, SQLite storage, and an interactive Streamlit dashboard of weather trends.</span>
+              <span data-lang="id">Pipeline data end-to-end untuk analitik iklim dan curah hujan Jakarta: proses ETL, pembersihan data, agregasi otomatis, penyimpanan SQLite, dan dashboard Streamlit interaktif untuk tren cuaca.</span>
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Streamlit</span></div>
+            <a class="btn-small mt-4 self-start" href="https://github.com/Flax9/ETL-Climate-Insight" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
+          </article>
+          <article class="reveal card flex flex-col p-6 transition hover:border-amber-500/40">
+            <h4 class="font-heading text-lg font-bold text-white"><span data-lang="en">CPS Data Center Climate Control</span><span data-lang="id">CPS Kendali Iklim Data Center</span></h4>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-400">
+              <span data-lang="en">Cyber-physical system that keeps a data center's climate in range with PID control: simulated ESP32 edge devices send data to a FastAPI back end, stored in PostgreSQL and shown on a Streamlit dashboard.</span>
+              <span data-lang="id">Cyber-physical system untuk menjaga iklim data center dengan kendali PID: perangkat edge ESP32 (simulasi) mengirim data ke back-end FastAPI, disimpan di PostgreSQL, dan ditampilkan di dashboard Streamlit.</span>
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2"><span class="tag">ESP32</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Streamlit</span></div>
+            <a class="btn-small mt-4 self-start" href="https://github.com/Flax9/CPS-Kendali-Iklim-Data-Center-Berbasis-PID-ESP32-Streamlit-" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SKILLS ============================== -->
+    <section id="skills" class="bg-[#0f0f0f] py-20">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="reveal">
+          <p class="eyebrow"><span data-lang="en">Skills</span><span data-lang="id">Keahlian</span></p>
+          <h2 class="section-title"><span data-lang="en">Technical skills</span><span data-lang="id">Keahlian teknis</span></h2>
+          <p class="mt-3 flex flex-wrap items-center gap-4 text-sm text-slate-400">
+            <span class="inline-flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-amber-500" aria-hidden="true"></span><span data-lang="en">Daily use</span><span data-lang="id">Rutin dipakai</span></span>
+            <span class="inline-flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full border border-slate-500" aria-hidden="true"></span>Familiar</span>
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="reveal card p-6">
+            <h3 class="font-heading text-lg font-bold text-white"><span data-lang="en">Languages</span><span data-lang="id">Bahasa</span></h3>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag !border-amber-500/40 !text-amber-300">PHP</li><li class="tag !border-amber-500/40 !text-amber-300">Go</li><li class="tag !border-amber-500/40 !text-amber-300">Python</li><li class="tag !border-amber-500/40 !text-amber-300">JavaScript</li><li class="tag">C/C++</li>
+            </ul>
+          </div>
+          <div class="reveal card p-6">
+            <h3 class="font-heading text-lg font-bold text-white">Frameworks</h3>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag !border-amber-500/40 !text-amber-300">CodeIgniter 4</li><li class="tag !border-amber-500/40 !text-amber-300">Laravel (Livewire)</li><li class="tag !border-amber-500/40 !text-amber-300">FastAPI</li><li class="tag">Streamlit</li><li class="tag">Tailwind CSS</li><li class="tag">Bootstrap</li>
+            </ul>
+          </div>
+          <div class="reveal card p-6">
+            <h3 class="font-heading text-lg font-bold text-white"><span data-lang="en">Data</span><span data-lang="id">Data &amp; Database</span></h3>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag !border-amber-500/40 !text-amber-300">MySQL / MariaDB</li><li class="tag !border-amber-500/40 !text-amber-300">PostgreSQL</li><li class="tag">SQLite</li><li class="tag">Redis</li><li class="tag">Kafka</li>
+            </ul>
+          </div>
+          <div class="reveal card p-6">
+            <h3 class="font-heading text-lg font-bold text-white">Infra &amp; Tools</h3>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li class="tag !border-amber-500/40 !text-amber-300">Docker</li><li class="tag !border-amber-500/40 !text-amber-300">Git / GitHub</li><li class="tag !border-amber-500/40 !text-amber-300">k6</li><li class="tag">gRPC</li><li class="tag">HAProxy</li><li class="tag">Grafana / InfluxDB</li><li class="tag">Apache Airflow</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CERTIFICATES ============================== -->
+    <section id="certificates" class="py-20">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="reveal">
+          <p class="eyebrow"><span data-lang="en">Certificates</span><span data-lang="id">Sertifikat</span></p>
+          <h2 class="section-title"><span data-lang="en">Certificates &amp; achievements</span><span data-lang="id">Sertifikat &amp; pencapaian</span></h2>
+        </div>
+
+        <div class="mt-10 grid gap-5 md:grid-cols-2">
+          <div class="reveal card flex items-start gap-4 border-amber-500/30 p-6">
+            <svg class="icon mt-1 text-2xl text-amber-500" aria-hidden="true"><use href="#i-trophy"/></svg>
+            <div class="flex-1">
+              <h3 class="font-heading text-lg font-bold text-white"><span data-lang="en">Top 10 Finalist: Pertamina Camp 2026</span><span data-lang="id">Finalis 10 Tim Terbaik: Pertamina Camp 2026</span></h3>
+              <p class="text-sm text-slate-400"><span data-lang="en">Faculty of Computer Science UB × Pertamina · 2026</span><span data-lang="id">FILKOM UB × Pertamina · 2026</span></p>
+              <a class="btn-small mt-3" href="assets/certs/pertamina-camp-2026.jpg" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span data-lang="en">View</span><span data-lang="id">Lihat</span></a>
+            </div>
+          </div>
+          <div class="reveal card flex items-start gap-4 p-6">
+            <span class="mt-0.5 rounded-lg bg-blue-500/10 px-2 py-1 font-heading text-xs font-bold text-blue-300">BNSP</span>
+            <div class="flex-1">
+              <h3 class="font-heading text-lg font-bold text-white"><span data-lang="en">Certificate of Competence: Industrial Entrepreneurship, Level IV</span><span data-lang="id">Sertifikat Kompetensi: Kewirausahaan Industri Jenjang IV</span></h3>
+              <p class="text-sm text-slate-400"><span data-lang="en">BNSP (Indonesian Professional Certification Authority) · 2024</span><span data-lang="id">BNSP (Badan Nasional Sertifikasi Profesi) · 2024</span></p>
+              <a class="btn-small mt-3" href="assets/certs/bnsp-kewirausahaan-industri.jpg" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span data-lang="en">View</span><span data-lang="id">Lihat</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TODO: add Coursera verification links (and years) when available -->
+        <ul class="mt-5 grid gap-3 sm:grid-cols-2">
+          <li class="reveal card flex items-center gap-3 px-5 py-4"><span class="rounded bg-white/5 px-2 py-0.5 text-[11px] font-bold text-slate-300">Coursera</span><span class="text-sm text-slate-200">SQL: A Practical Introduction for Querying Databases</span></li>
+          <li class="reveal card flex items-center gap-3 px-5 py-4"><span class="rounded bg-white/5 px-2 py-0.5 text-[11px] font-bold text-slate-300">Coursera</span><span class="text-sm text-slate-200">Build a Machine Learning Web App with Streamlit and Python</span></li>
+          <li class="reveal card flex items-center gap-3 px-5 py-4"><span class="rounded bg-white/5 px-2 py-0.5 text-[11px] font-bold text-slate-300">Coursera</span><span class="text-sm text-slate-200">Visual Analytics with Tableau</span></li>
+          <li class="reveal card flex items-center gap-3 px-5 py-4"><span class="rounded bg-white/5 px-2 py-0.5 text-[11px] font-bold text-slate-300">Coursera</span><span class="text-sm text-slate-200">Introduction to Embedded Machine Learning</span></li>
+        </ul>
+
+        <p class="reveal mt-5 text-sm italic text-slate-500">
+          <span data-lang="en">In progress: BNSP Web Developer certification.</span><span data-lang="id">Sedang proses: sertifikasi BNSP Web Developer.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section id="contact" class="bg-[#0f0f0f] py-24">
+      <div class="reveal mx-auto max-w-3xl px-6 text-center">
+        <p class="eyebrow"><span data-lang="en">Contact</span><span data-lang="id">Kontak</span></p>
+        <h2 class="section-title"><span data-lang="en">Let's work <span class="text-amber-500">together</span></span><span data-lang="id">Mari bekerja <span class="text-amber-500">sama</span></span></h2>
+        <p class="mx-auto mt-4 max-w-xl text-slate-400">
+          <span data-lang="en">I'm open to paid internships, remote, and can start right away. The fastest way to reach me is email.</span>
+          <span data-lang="id">Saya terbuka untuk paid internship, remote, dan bisa mulai segera. Cara tercepat menghubungi saya adalah lewat email.</span>
+        </p>
+        <a href="mailto:mahsanulfurqon8@gmail.com" class="btn-primary mt-8 !px-6 !py-3 !text-base">
+          <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>mahsanulfurqon8@gmail.com
+        </a>
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+          <a href="https://www.linkedin.com/in/ahsanul-furqon" target="_blank" rel="noopener" class="btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          <a href="https://github.com/Flax9" target="_blank" rel="noopener" class="btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          <a href="assets/cv/CV-Ahsanul-Furqon.pdf" class="btn-ghost" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="border-t border-line bg-black py-10">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 px-6 text-sm text-slate-500 md:flex-row">
+      <p>
+        &copy; <span id="year">2026</span> Ahsanul Furqon ·
+        <span data-lang="en">Built with HTML, Tailwind CSS &amp; JavaScript · Hosted on GitHub Pages</span>
+        <span data-lang="id">Dibuat dengan HTML, Tailwind CSS &amp; JavaScript · Di-hosting di GitHub Pages</span>
+      </p>
+      <div class="flex items-center gap-5 text-lg">
+        <a href="https://github.com/Flax9" target="_blank" rel="noopener" class="hover:text-white" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+        <a href="https://www.linkedin.com/in/ahsanul-furqon" target="_blank" rel="noopener" class="hover:text-white" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+        <a href="mailto:mahsanulfurqon8@gmail.com" class="hover:text-white" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        <a href="#top" class="hover:text-amber-400" aria-label="Back to top" data-en-label="Back to top" data-id-label="Kembali ke atas"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
