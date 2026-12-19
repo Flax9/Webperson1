@@ -112,6 +112,13 @@
       { en: 'Sensor data recorded by the team: acceleration |a| (blue) and rotation |g| (orange) while standing, walking, and running, on the wrist (top) and waist (bottom)', id: 'Data sensor rekaman tim: percepatan |a| (biru) dan rotasi |g| (oranye) saat diam, jalan, dan lari, di pergelangan (atas) dan pinggang (bawah)' },
       { en: 'Confusion matrix on an unseen test subject: every wrist window correct; small walk/run mix-ups at the waist', id: 'Confusion matrix pada subjek uji yang belum pernah dilihat: semua jendela pergelangan benar; sedikit tertukar jalan/lari di pinggang' },
     ],
+    etl: [
+      { en: 'Architecture: CSV sources, pandas ETL into SQLite, monthly aggregate, Streamlit dashboard, orchestrated by Airflow in Docker Compose', id: 'Arsitektur: sumber CSV, ETL pandas ke SQLite, agregat bulanan, dashboard Streamlit, diorkestrasi Airflow di Docker Compose' },
+      { en: 'Streamlit dashboard: KPIs, monthly waste trend, and filters by year, region, and source', id: 'Dashboard Streamlit: KPI, tren sampah bulanan, dan filter tahun, wilayah, serta sumber data' },
+      { en: 'Automated insight: peak-month detection and a data-driven policy note', id: 'Insight otomatis: deteksi bulan puncak dan catatan rekomendasi kebijakan berbasis data' },
+      { en: 'Airflow: the climate_etl DAG, scheduled daily', id: 'Airflow: DAG climate_etl, terjadwal harian' },
+      { en: 'Airflow: DAG details (BashOperator task run_etl_scripts)', id: 'Airflow: detail DAG (task BashOperator run_etl_scripts)' },
+    ],
     filkomhub: [
       { en: 'Smart Facility: room search with live availability', id: 'Smart Facility: cari ruang dengan ketersediaan real-time' },
       { en: "Login page with today's room availability", id: 'Halaman login dengan ketersediaan ruang hari ini' },
