@@ -119,6 +119,14 @@
       { en: 'Airflow: the climate_etl DAG, scheduled daily', id: 'Airflow: DAG climate_etl, terjadwal harian' },
       { en: 'Airflow: DAG details (BashOperator task run_etl_scripts)', id: 'Airflow: detail DAG (task BashOperator run_etl_scripts)' },
     ],
+    eticket: [
+      { en: 'Dashboard: active SLA alerts, ticket KPIs, and charts by status and category', id: 'Dashboard: alert SLA aktif, KPI tiket, serta grafik per status dan kategori' },
+      { en: 'Ticket queue with search, filters, and Excel/PDF export', id: 'Antrean tiket dengan pencarian, filter, serta ekspor Excel/PDF' },
+      { en: 'Two-step login: one-time code valid for 5 minutes (shown on screen in local demo mode)', id: 'Login dua langkah: kode sekali pakai berlaku 5 menit (ditampilkan di layar pada mode demo lokal)' },
+      { en: 'SLA alerts raised by a scheduled check every minute', id: 'Alert SLA dari pemeriksaan terjadwal setiap menit' },
+      { en: 'User management with three roles: admin, agent, requester (demo data)', id: 'Manajemen pengguna dengan tiga peran: admin, petugas, pemohon (data demo)' },
+      { en: 'Statistics slideshow for service presentations', id: 'Tayangan statistik untuk presentasi layanan' },
+    ],
     filkomhub: [
       { en: 'Smart Facility: room search with live availability', id: 'Smart Facility: cari ruang dengan ketersediaan real-time' },
       { en: "Login page with today's room availability", id: 'Halaman login dengan ketersediaan ruang hari ini' },
