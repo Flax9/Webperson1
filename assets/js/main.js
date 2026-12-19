@@ -89,6 +89,69 @@
     items.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
+  // ---- Screenshot gallery -------------------------------------------------
+  var GALLERIES = {
+    pertamina: [
+      { en: 'AI procurement assistant: chat home', id: 'Asisten AI pengadaan: beranda chat' },
+      { en: 'Generate RKS form', id: 'Formulir Generate RKS' },
+      { en: 'Knowledge base synced from Google Drive (sensitive data blurred)', id: 'Knowledge base tersinkron dari Google Drive (data sensitif diblur)' },
+      { en: 'Login page', id: 'Halaman login' },
+    ],
+    ekinerja: [
+      { en: 'Data management (dark mode)', id: 'Manajemen data (mode gelap)' },
+      { en: 'Data management (light mode)', id: 'Manajemen data (mode terang)' },
+      { en: 'Restricted access for data entry', id: 'Akses terbatas untuk entri data' },
+    ],
+    filkomhub: [
+      { en: 'Smart Facility: room search with live availability', id: 'Smart Facility: cari ruang dengan ketersediaan real-time' },
+      { en: "Login page with today's room availability", id: 'Halaman login dengan ketersediaan ruang hari ini' },
+    ],
+  };
+  var dialog = document.getElementById('lightbox');
+  if (dialog && typeof dialog.showModal === 'function') {
+    var lbImg = document.getElementById('lb-img');
+    var lbCaption = document.getElementById('lb-caption');
+    var lbCount = document.getElementById('lb-count');
+    var current = { slug: null, index: 0 };
+
+    var render = function () {
+      var items = GALLERIES[current.slug];
+      var item = items[current.index];
+      var lang = root.lang === 'id' ? 'id' : 'en';
+      lbImg.src = 'assets/img/projects/' + current.slug + '-' + (current.index + 1) + '.webp';
+      lbImg.alt = item[lang];
+      lbCaption.textContent = item[lang];
+      lbCount.textContent = (current.index + 1) + ' / ' + items.length;
+      var multi = items.length > 1;
+      document.getElementById('lb-prev').classList.toggle('hidden', !multi);
+      document.getElementById('lb-next').classList.toggle('hidden', !multi);
+    };
+    var step = function (d) {
+      var n = GALLERIES[current.slug].length;
+      current.index = (current.index + d + n) % n;
+      render();
+    };
+
+    document.querySelectorAll('[data-gallery]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        current = { slug: btn.getAttribute('data-gallery'), index: 0 };
+        render();
+        dialog.showModal();
+      });
+    });
+    document.getElementById('lb-prev').addEventListener('click', function () { step(-1); });
+    document.getElementById('lb-next').addEventListener('click', function () { step(1); });
+    document.getElementById('lb-close').addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') step(-1);
+      if (e.key === 'ArrowRight') step(1);
+    });
+    document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+      btn.addEventListener('click', function () { if (dialog.open) render(); });
+    });
+  }
+
   // ---- Footer year ----------------------------------------------------------
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());

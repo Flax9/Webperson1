@@ -78,6 +78,11 @@ html[lang='id'] [data-lang='en'] {
   }
 }
 
+/* Screenshot lightbox */
+#lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+}
+
 /* Reveal-on-scroll; only when JS is running and motion is allowed. */
 .js .reveal {
   opacity: 0;

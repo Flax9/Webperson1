@@ -49,6 +49,9 @@
     <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></g></symbol>
     <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></g></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></g></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></g></symbol>
     <symbol id="i-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></g></symbol>
   </svg>
 
@@ -344,6 +347,15 @@
 
           <!-- 2. Pertamina -->
           <article class="reveal card flex flex-col p-7 transition hover:border-amber-500/40 hover:shadow-glow">
+            <button type="button" class="group relative mb-5 block w-full overflow-hidden rounded-xl border border-line bg-ink" data-gallery="pertamina"
+                    aria-label="View 4 screenshots" data-en-label="View 4 screenshots" data-id-label="Lihat 4 tangkapan layar">
+              <img src="assets/img/projects/pertamina-1.webp" width="1600" height="808" loading="lazy"
+                   alt="ITeC AI procurement assistant: chat home" data-en-alt="ITeC AI procurement assistant: chat home" data-id-alt="Asisten AI pengadaan ITeC: beranda chat"
+                   class="aspect-[16/9] w-full object-cover object-top transition duration-500 group-hover:scale-[1.02]">
+              <span class="absolute bottom-2 right-2 inline-flex items-center gap-1.5 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur">
+                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>4 <span data-lang="en">screenshots</span><span data-lang="id">gambar</span>
+              </span>
+            </button>
             <div class="flex flex-wrap items-center gap-2">
               <span class="label border border-amber-500/30 bg-amber-500/10 text-amber-400"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg><span data-lang="en">Top 10 Finalist</span><span data-lang="id">Finalis 10 Besar</span></span>
               <span class="label border border-blue-500/30 bg-blue-500/10 text-blue-300"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span data-lang="en">Team project</span><span data-lang="id">Proyek tim</span></span>
@@ -370,6 +382,15 @@
 
           <!-- 3. E-Kinerja BBPOM -->
           <article class="reveal card flex flex-col p-7 transition hover:border-amber-500/40 hover:shadow-glow">
+            <button type="button" class="group relative mb-5 block w-full overflow-hidden rounded-xl border border-line bg-ink" data-gallery="ekinerja"
+                    aria-label="View 3 screenshots" data-en-label="View 3 screenshots" data-id-label="Lihat 3 tangkapan layar">
+              <img src="assets/img/projects/ekinerja-1.webp" width="1600" height="838" loading="lazy"
+                   alt="E-Kinerja data management page" data-en-alt="E-Kinerja data management page" data-id-alt="Halaman manajemen data E-Kinerja"
+                   class="aspect-[16/9] w-full object-cover object-top transition duration-500 group-hover:scale-[1.02]">
+              <span class="absolute bottom-2 right-2 inline-flex items-center gap-1.5 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur">
+                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>3 <span data-lang="en">screenshots</span><span data-lang="id">gambar</span>
+              </span>
+            </button>
             <div class="flex flex-wrap items-center gap-2">
               <span class="label border border-purple-500/30 bg-purple-500/10 text-purple-300"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span data-lang="en">Internal project</span><span data-lang="id">Proyek internal</span></span>
               <span class="label border border-line text-slate-400"><span data-lang="en">Internship · BBPOM Surabaya</span><span data-lang="id">PKL · BBPOM Surabaya</span></span>
@@ -388,7 +409,6 @@
             <div class="mt-2 flex flex-wrap gap-2"><span class="tag">CodeIgniter 4</span><span class="tag">MySQL</span><span class="tag">AJAX</span><span class="tag">Telegram Bot</span></div>
             <div class="mt-5 flex flex-wrap gap-2 border-t border-line pt-5">
               <a class="btn-small" href="https://github.com/Flax9/Project-PKL-Flax" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
-              <!-- TODO: add anonymised screenshots link when available -->
             </div>
           </article>
 
@@ -420,6 +440,15 @@
         <h3 class="reveal mt-16 font-heading text-2xl font-bold text-white"><span data-lang="en">More projects</span><span data-lang="id">Proyek lainnya</span></h3>
         <div class="mt-6 grid gap-5 md:grid-cols-3">
           <article class="reveal card flex flex-col p-6 transition hover:border-amber-500/40">
+            <button type="button" class="group relative mb-4 block w-full overflow-hidden rounded-xl border border-line bg-ink" data-gallery="filkomhub"
+                    aria-label="View 2 screenshots" data-en-label="View 2 screenshots" data-id-label="Lihat 2 tangkapan layar">
+              <img src="assets/img/projects/filkomhub-1.webp" width="1600" height="825" loading="lazy"
+                   alt="FilkomHub Smart Facility room search" data-en-alt="FilkomHub Smart Facility room search" data-id-alt="Pencarian ruang Smart Facility FilkomHub"
+                   class="aspect-[16/9] w-full object-cover object-top transition duration-500 group-hover:scale-[1.02]">
+              <span class="absolute bottom-2 right-2 inline-flex items-center gap-1.5 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur">
+                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>2 <span data-lang="en">screenshots</span><span data-lang="id">gambar</span>
+              </span>
+            </button>
             <h4 class="font-heading text-lg font-bold text-white">FilkomHub</h4>
             <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-400">
               <span data-lang="en">Smart-campus platform for FILKOM UB: one SSO login and notification hub for three subsystems. I built the <span class="text-slate-200">Smart Facility</span> module (room search &amp; booking).</span>
@@ -571,6 +600,20 @@
       </div>
     </div>
   </footer>
+
+  <!-- Screenshot lightbox -->
+  <dialog id="lightbox" class="w-[min(96vw,1200px)] max-w-none rounded-2xl border border-line bg-card p-0 text-slate-200" aria-label="Screenshots">
+    <figure class="relative">
+      <img id="lb-img" src="" alt="" class="max-h-[78vh] w-full rounded-t-2xl bg-ink object-contain">
+      <figcaption class="flex items-center justify-between gap-4 px-5 py-4 text-sm">
+        <span id="lb-caption" class="text-slate-300"></span>
+        <span id="lb-count" class="shrink-0 text-xs text-slate-500"></span>
+      </figcaption>
+      <button type="button" id="lb-prev" class="absolute left-3 top-[40%] rounded-full bg-black/60 p-2.5 text-xl text-white hover:bg-amber-500 hover:text-black" aria-label="Previous" data-en-label="Previous" data-id-label="Sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+      <button type="button" id="lb-next" class="absolute right-3 top-[40%] rounded-full bg-black/60 p-2.5 text-xl text-white hover:bg-amber-500 hover:text-black" aria-label="Next" data-en-label="Next" data-id-label="Berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+      <button type="button" id="lb-close" class="absolute right-3 top-3 rounded-full bg-black/60 p-2 text-xl text-white hover:bg-amber-500 hover:text-black" aria-label="Close" data-en-label="Close" data-id-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </figure>
+  </dialog>
 
   <script src="assets/js/main.js" defer></script>
 </body>
