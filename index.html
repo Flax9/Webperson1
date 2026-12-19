@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261219">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261219b">
 
   <!-- Marks JS as available (enables reveal animation) and restores the saved language before paint. -->
   <script>
@@ -316,6 +316,15 @@
 
           <!-- 1. Capstone -->
           <article class="reveal card flex flex-col p-7 transition hover:border-amber-500/40 hover:shadow-glow">
+            <button type="button" class="group relative mb-7 block w-full overflow-hidden rounded-xl border border-line bg-ink" data-gallery="capstone"
+                    aria-label="View 4 screenshots, including the architecture diagram" data-en-label="View 4 screenshots, including the architecture diagram" data-id-label="Lihat 4 gambar, termasuk diagram arsitektur">
+              <img src="assets/img/projects/capstone-1.webp" width="1415" height="820" loading="lazy"
+                   alt="Grafana dashboard during the k6 load test" data-en-alt="Grafana dashboard during the k6 load test" data-id-alt="Dashboard Grafana saat uji beban k6"
+                   class="aspect-[16/9] w-full object-cover object-top transition duration-500 group-hover:scale-[1.02]">
+              <span class="absolute bottom-2 right-2 inline-flex items-center gap-1.5 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur">
+                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>4 <span data-lang="en">images · architecture</span><span data-lang="id">gambar · arsitektur</span>
+              </span>
+            </button>
             <div class="flex flex-wrap items-center gap-2">
               <span class="label border border-blue-500/30 bg-blue-500/10 text-blue-300"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span data-lang="en">Team project</span><span data-lang="id">Proyek tim</span></span>
               <span class="label border border-line text-slate-400">Capstone × CIMB Niaga</span>
@@ -604,7 +613,9 @@
   <!-- Screenshot lightbox -->
   <dialog id="lightbox" class="w-[min(96vw,1200px)] max-w-none rounded-2xl border border-line bg-card p-0 text-slate-200" aria-label="Screenshots">
     <figure class="relative">
-      <img id="lb-img" src="" alt="" class="max-h-[78vh] w-full rounded-t-2xl bg-ink object-contain">
+      <div id="lb-frame" class="max-h-[78vh] overflow-y-auto overscroll-contain rounded-t-2xl bg-ink">
+        <img id="lb-img" src="" alt="" class="max-h-[78vh] w-full object-contain">
+      </div>
       <figcaption class="flex items-center justify-between gap-4 px-5 py-4 text-sm">
         <span id="lb-caption" class="text-slate-300"></span>
         <span id="lb-count" class="shrink-0 text-xs text-slate-500"></span>
@@ -615,6 +626,6 @@
     </figure>
   </dialog>
 
-  <script src="assets/js/main.js?v=20261219" defer></script>
+  <script src="assets/js/main.js?v=20261219b" defer></script>
 </body>
 </html>

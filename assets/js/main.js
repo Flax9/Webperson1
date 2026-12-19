@@ -91,6 +91,12 @@
 
   // ---- Screenshot gallery -------------------------------------------------
   var GALLERIES = {
+    capstone: [
+      { en: 'Grafana during the k6 test: server-side throughput, zero gRPC errors, p95 latency', id: 'Grafana saat uji k6: throughput sisi server, nol error gRPC, latency p95' },
+      { en: 'System architecture: HAProxy, gRPC services, Kafka workers, PgBouncer, PostgreSQL + Redis (CQRS). Scroll to see all', id: 'Arsitektur sistem: HAProxy, layanan gRPC, worker Kafka, PgBouncer, PostgreSQL + Redis (CQRS). Gulir untuk melihat semua', tall: true },
+      { en: 'k6 client-side results: 1,009,693 iterations, 100% checks passed. The 16,667/s target exceeded what one laptop could generate', id: 'Hasil k6 sisi klien: 1.009.693 iterasi, 100% check lolos. Target 16.667/detik melebihi kemampuan satu laptop' },
+      { en: 'Go runtime under load: goroutines and heap memory per service', id: 'Runtime Go saat dibebani: goroutine dan memori heap per layanan' },
+    ],
     pertamina: [
       { en: 'AI procurement assistant: chat home', id: 'Asisten AI pengadaan: beranda chat' },
       { en: 'Generate RKS form', id: 'Formulir Generate RKS' },
@@ -110,6 +116,7 @@
   var dialog = document.getElementById('lightbox');
   if (dialog && typeof dialog.showModal === 'function') {
     var lbImg = document.getElementById('lb-img');
+    var lbFrame = document.getElementById('lb-frame');
     var lbCaption = document.getElementById('lb-caption');
     var lbCount = document.getElementById('lb-count');
     var current = { slug: null, index: 0 };
@@ -119,6 +126,8 @@
       var item = items[current.index];
       var lang = root.lang === 'id' ? 'id' : 'en';
       lbImg.src = 'assets/img/projects/' + current.slug + '-' + (current.index + 1) + '.webp';
+      lbFrame.classList.toggle('is-tall', !!item.tall);
+      lbFrame.scrollTop = 0;
       lbImg.alt = item[lang];
       lbCaption.textContent = item[lang];
       lbCount.textContent = (current.index + 1) + ' / ' + items.length;

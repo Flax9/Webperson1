@@ -83,6 +83,17 @@ html[lang='id'] [data-lang='en'] {
   background: rgba(0, 0, 0, 0.85);
 }
 
+/* Tall images (e.g. architecture diagrams) scroll inside the frame */
+#lb-frame.is-tall {
+  background: #fff;
+}
+#lb-frame.is-tall #lb-img {
+  max-height: none;
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
 /* Reveal-on-scroll; only when JS is running and motion is allowed. */
 .js .reveal {
   opacity: 0;
