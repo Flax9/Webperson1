@@ -92,8 +92,8 @@
   // ---- Screenshot gallery -------------------------------------------------
   var GALLERIES = {
     capstone: [
+      { en: 'System architecture: HAProxy, gRPC services, Kafka workers, PgBouncer, PostgreSQL + Redis (CQRS)', id: 'Arsitektur sistem: HAProxy, layanan gRPC, worker Kafka, PgBouncer, PostgreSQL + Redis (CQRS)' },
       { en: 'Grafana during the k6 test: server-side throughput, zero gRPC errors, p95 latency', id: 'Grafana saat uji k6: throughput sisi server, nol error gRPC, latency p95' },
-      { en: 'System architecture: HAProxy, gRPC services, Kafka workers, PgBouncer, PostgreSQL + Redis (CQRS). Scroll to see all', id: 'Arsitektur sistem: HAProxy, layanan gRPC, worker Kafka, PgBouncer, PostgreSQL + Redis (CQRS). Gulir untuk melihat semua', tall: true },
       { en: 'k6 client-side results: 1,009,693 iterations, 100% checks passed. The 16,667/s target exceeded what one laptop could generate', id: 'Hasil k6 sisi klien: 1.009.693 iterasi, 100% check lolos. Target 16.667/detik melebihi kemampuan satu laptop' },
       { en: 'Go runtime under load: goroutines and heap memory per service', id: 'Runtime Go saat dibebani: goroutine dan memori heap per layanan' },
     ],
