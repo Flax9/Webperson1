@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261219c">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261219d">
 
   <!-- Marks JS as available (enables reveal animation) and restores the saved language before paint. -->
   <script>
@@ -476,13 +476,21 @@
             <a class="btn-small mt-4 self-start" href="https://github.com/Flax9/ETL-Climate-Insight" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
           </article>
           <article class="reveal card flex flex-col p-6 transition hover:border-amber-500/40">
-            <h4 class="font-heading text-lg font-bold text-white"><span data-lang="en">CPS Data Center Climate Control</span><span data-lang="id">CPS Kendali Iklim Data Center</span></h4>
+            <button type="button" class="group relative mb-6 block w-full overflow-hidden rounded-xl border border-line bg-white" data-gallery="edgeai"
+                    aria-label="View 2 images" data-en-label="View 2 images" data-id-label="Lihat 2 gambar">
+              <img src="assets/img/projects/edgeai-1.webp" width="1469" height="826" loading="lazy"
+                   alt="Accelerometer and gyroscope signals for standing, walking, and running" data-en-alt="Accelerometer and gyroscope signals for standing, walking, and running" data-id-alt="Sinyal akselerometer dan giroskop saat diam, jalan, dan lari"
+                   class="aspect-[16/9] w-full object-contain transition duration-500 group-hover:scale-[1.02]">
+              <span class="absolute bottom-2 right-2 inline-flex items-center gap-1.5 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur">
+                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>2 <span data-lang="en">images</span><span data-lang="id">gambar</span>
+              </span>
+            </button>
+            <h4 class="font-heading text-lg font-bold text-white"><span data-lang="en">Edge AI Activity Recognition</span><span data-lang="id">Pengenalan Aktivitas Edge AI</span></h4>
             <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-400">
-              <span data-lang="en">Cyber-physical system that keeps a data center's climate in range with PID control: simulated ESP32 edge devices send data to a FastAPI back end, stored in PostgreSQL and shown on a Streamlit dashboard.</span>
-              <span data-lang="id">Cyber-physical system untuk menjaga iklim data center dengan kendali PID: perangkat edge ESP32 (simulasi) mengirim data ke back-end FastAPI, disimpan di PostgreSQL, dan ditampilkan di dashboard Streamlit.</span>
+              <span data-lang="en">An ESP32 + MPU6050 recognises standing, walking, and running on-device with a 2.8 KB int8 model (<span class="text-slate-200">0.985 macro-F1</span> on unseen subjects) and streams results over MQTT to the lecturer's IoT platform. Team of 5: I recorded the dataset, built the firmware, and integrated it with the platform.</span>
+              <span data-lang="id">ESP32 + MPU6050 mengenali aktivitas diam, jalan, dan lari langsung di perangkat dengan model int8 2,8 KB (<span class="text-slate-200">F1-makro 0,985</span> pada subjek baru), lalu mengirim hasilnya lewat MQTT ke platform IoT milik dosen. Tim 5 orang: saya merekam dataset, membangun firmware, dan mengintegrasikannya dengan platform.</span>
             </p>
-            <div class="mt-4 flex flex-wrap gap-2"><span class="tag">ESP32</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Streamlit</span></div>
-            <a class="btn-small mt-4 self-start" href="https://github.com/Flax9/CPS-Kendali-Iklim-Data-Center-Berbasis-PID-ESP32-Streamlit-" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Repo</a>
+            <div class="mt-4 flex flex-wrap gap-2"><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">TFLite Micro</span><span class="tag">MQTT</span></div>
           </article>
         </div>
       </div>
@@ -626,6 +634,6 @@
     </figure>
   </dialog>
 
-  <script src="assets/js/main.js?v=20261219c" defer></script>
+  <script src="assets/js/main.js?v=20261219d" defer></script>
 </body>
 </html>

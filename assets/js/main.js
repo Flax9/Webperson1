@@ -108,6 +108,10 @@
       { en: 'Data management (light mode)', id: 'Manajemen data (mode terang)' },
       { en: 'Restricted access for data entry', id: 'Akses terbatas untuk entri data' },
     ],
+    edgeai: [
+      { en: 'Sensor data recorded by the team: acceleration |a| (blue) and rotation |g| (orange) while standing, walking, and running, on the wrist (top) and waist (bottom)', id: 'Data sensor rekaman tim: percepatan |a| (biru) dan rotasi |g| (oranye) saat diam, jalan, dan lari, di pergelangan (atas) dan pinggang (bawah)' },
+      { en: 'Confusion matrix on an unseen test subject: every wrist window correct; small walk/run mix-ups at the waist', id: 'Confusion matrix pada subjek uji yang belum pernah dilihat: semua jendela pergelangan benar; sedikit tertukar jalan/lari di pinggang' },
+    ],
     filkomhub: [
       { en: 'Smart Facility: room search with live availability', id: 'Smart Facility: cari ruang dengan ketersediaan real-time' },
       { en: "Login page with today's room availability", id: 'Halaman login dengan ketersediaan ruang hari ini' },
