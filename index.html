@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261219d">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261219e">
 
   <!-- Marks JS as available (enables reveal animation) and restores the saved language before paint. -->
   <script>
@@ -80,7 +80,7 @@
           <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-set-lang="id" aria-pressed="false">ID</button>
         </div>
-        <a href="assets/cv/CV-Ahsanul-Furqon.pdf?v=20261219" class="btn-primary hidden !px-4 !py-2 !text-xs sm:inline-flex" download>
+        <a href="assets/cv/CV-Ahsanul-Furqon-EN.pdf?v=20261219" data-cv class="btn-primary hidden !px-4 !py-2 !text-xs sm:inline-flex" download>
           <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
           <span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span>
         </a>
@@ -101,7 +101,7 @@
         <a href="#skills" class="nav-link border-b border-white/5 py-3"><span data-lang="en">Skills</span><span data-lang="id">Keahlian</span></a>
         <a href="#certificates" class="nav-link border-b border-white/5 py-3"><span data-lang="en">Certificates</span><span data-lang="id">Sertifikat</span></a>
         <a href="#contact" class="nav-link border-b border-white/5 py-3"><span data-lang="en">Contact</span><span data-lang="id">Kontak</span></a>
-        <a href="assets/cv/CV-Ahsanul-Furqon.pdf?v=20261219" class="py-3 text-sm font-bold text-amber-500" download>
+        <a href="assets/cv/CV-Ahsanul-Furqon-EN.pdf?v=20261219" data-cv class="py-3 text-sm font-bold text-amber-500" download>
           <span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span>
         </a>
       </div>
@@ -134,7 +134,7 @@
           </p>
 
           <div class="mt-8 flex flex-wrap items-center gap-3">
-            <a href="assets/cv/CV-Ahsanul-Furqon.pdf?v=20261219" class="btn-primary" download>
+            <a href="assets/cv/CV-Ahsanul-Furqon-EN.pdf?v=20261219" data-cv class="btn-primary" download>
               <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
               <span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span>
             </a>
@@ -595,7 +595,7 @@
         <div class="mt-6 flex flex-wrap justify-center gap-3">
           <a href="https://www.linkedin.com/in/ahsanul-furqon" target="_blank" rel="noopener" class="btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
           <a href="https://github.com/Flax9" target="_blank" rel="noopener" class="btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
-          <a href="assets/cv/CV-Ahsanul-Furqon.pdf?v=20261219" class="btn-ghost" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span></a>
+          <a href="assets/cv/CV-Ahsanul-Furqon-EN.pdf?v=20261219" data-cv class="btn-ghost" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span></a>
         </div>
       </div>
     </section>
@@ -618,6 +618,31 @@
     </div>
   </footer>
 
+  <!-- CV language picker -->
+  <dialog id="cv-dialog" class="w-[min(92vw,420px)] max-w-none rounded-2xl border border-line bg-card p-0 text-slate-200" aria-labelledby="cv-title">
+    <div class="p-6">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <h3 id="cv-title" class="font-heading text-lg font-bold text-white"><span data-lang="en">Download CV</span><span data-lang="id">Unduh CV</span></h3>
+          <p class="mt-1 text-sm text-slate-400"><span data-lang="en">Which language would you like?</span><span data-lang="id">Pilih versi bahasa CV.</span></p>
+        </div>
+        <button type="button" id="cv-close" class="rounded-full p-1.5 text-xl text-slate-400 hover:bg-white/5 hover:text-white" aria-label="Close" data-en-label="Close" data-id-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="mt-5 grid gap-3">
+      <a href="assets/cv/CV-Ahsanul-Furqon-EN.pdf?v=20261219" download="CV-Ahsanul-Furqon-EN.pdf" data-cv-lang="en" class="cv-option flex items-center gap-4 rounded-xl border border-line px-4 py-3 transition hover:border-amber-500/60 hover:bg-amber-500/5 focus-visible:border-amber-500/60">
+        <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-amber-500/10 text-sm font-bold text-amber-400">EN</span>
+        <span class="flex-1"><span class="block font-semibold text-white">English</span><span class="text-xs text-slate-500">PDF · 1 <span data-lang="en">page</span><span data-lang="id">halaman</span></span></span>
+        <svg class="icon text-slate-400" aria-hidden="true"><use href="#i-download"/></svg>
+      </a>
+      <a href="assets/cv/CV-Ahsanul-Furqon-ID.pdf?v=20261219" download="CV-Ahsanul-Furqon-ID.pdf" data-cv-lang="id" class="cv-option flex items-center gap-4 rounded-xl border border-line px-4 py-3 transition hover:border-amber-500/60 hover:bg-amber-500/5 focus-visible:border-amber-500/60">
+        <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-amber-500/10 text-sm font-bold text-amber-400">ID</span>
+        <span class="flex-1"><span class="block font-semibold text-white">Bahasa Indonesia</span><span class="text-xs text-slate-500">PDF · 1 <span data-lang="en">page</span><span data-lang="id">halaman</span></span></span>
+        <svg class="icon text-slate-400" aria-hidden="true"><use href="#i-download"/></svg>
+      </a>
+      </div>
+    </div>
+  </dialog>
+
   <!-- Screenshot lightbox -->
   <dialog id="lightbox" class="w-[min(96vw,1200px)] max-w-none rounded-2xl border border-line bg-card p-0 text-slate-200" aria-label="Screenshots">
     <figure class="relative">
@@ -634,6 +659,6 @@
     </figure>
   </dialog>
 
-  <script src="assets/js/main.js?v=20261219d" defer></script>
+  <script src="assets/js/main.js?v=20261219e" defer></script>
 </body>
 </html>

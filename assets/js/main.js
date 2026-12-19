@@ -165,6 +165,29 @@
     });
   }
 
+  // ---- CV language picker ---------------------------------------------------
+  var cvDialog = document.getElementById('cv-dialog');
+  if (cvDialog && typeof cvDialog.showModal === 'function') {
+    document.querySelectorAll('[data-cv]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (typeof toggle === 'function') toggle(false);
+        cvDialog.showModal();
+        var preferred = cvDialog.querySelector('[data-cv-lang="' + (root.lang === 'id' ? 'id' : 'en') + '"]');
+        cvDialog.querySelectorAll('.cv-option').forEach(function (o) {
+          o.classList.toggle('!border-amber-500/60', o === preferred);
+          o.classList.toggle('!bg-amber-500/5', o === preferred);
+        });
+        if (preferred) preferred.focus();
+      });
+    });
+    cvDialog.querySelectorAll('.cv-option').forEach(function (o) {
+      o.addEventListener('click', function () { setTimeout(function () { cvDialog.close(); }, 150); });
+    });
+    document.getElementById('cv-close').addEventListener('click', function () { cvDialog.close(); });
+    cvDialog.addEventListener('click', function (e) { if (e.target === cvDialog) cvDialog.close(); });
+  }
+
   // ---- Footer year ----------------------------------------------------------
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());

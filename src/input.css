@@ -79,7 +79,8 @@ html[lang='id'] [data-lang='en'] {
 }
 
 /* Screenshot lightbox */
-#lightbox::backdrop {
+#lightbox::backdrop,
+#cv-dialog::backdrop {
   background: rgba(0, 0, 0, 0.85);
 }
 
